@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | МастерСтрой</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/calculator.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="images\logo.jpg" alt="МастерСтрой" class="logo-img">
+                    <div class="logo-text">
+                        <h1>МастерСтрой</h1>
+                        <p>строим с душой с 2010 года</p>
+                    </div>
+                    <div class="nav-links">
+                        <a href="index.html" class="nav-link">Главная</a>
+                        <a href="services.html" class="nav-link">Услуги</a>
+                        <a href="projects.html" class="nav-link">Наши проекты</a>
+                        <a href="estimate.html" class="nav-link">Калькулятор сметы</a>
+                        <a href="about.html" class="nav-link">О компании</a>
+                        <a href="contacts.html" class="nav-link active">Контакты</a>
+                    </div>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+    </header>
+
+    <main class="container">
+        <div class="section">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts-flex">
+                <div class="contact-info">
+                    <h3>📞 Свяжитесь с нами</h3>
+                    <p style="margin: 20px 0;"><strong>Телефон:</strong> +7 (495) 123-45-67</p>
+                    <p><strong>Email:</strong> info@masterstroy.ru</p>
+                    <p><strong>Адрес:</strong> г. Москва, ул. Строителей, д. 10, офис 305</p>
+                    <p><strong>Режим работы:</strong> Пн-Пт 9:00 – 20:00, Сб 10:00–16:00</p>
+                    <div style="margin-top: 24px; background: #f5b04220; padding: 16px; border-radius: 20px;">
+                        <strong>🚗 Как добраться:</strong> Метро "Строительная", 5 мин пешком.
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>📨 Отправить заявку на расчет</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="clientName" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="clientPhone" placeholder="Телефон" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="3" placeholder="Комментарий / пожелания"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Отправить заявку</button>
+                        <div id="formFeedback" style="margin-top: 15px;"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>🏗️ МастерСтрой — строим будущее вместе</div>
+                <div>📱 +7 (495) 123-45-67</div>
+                <div>✉️ master@stroy.ru</div>
+            </div>
+            <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+        </div>
+    </footer>
+
+    <!-- Плавающая кнопка чата -->
+    <div class="chat-button" id="chatButton">
+        <div class="chat-button-icon">💬</div>
+        <div class="chat-button-text">Напишите нам</div>
+    </div>
+
+    <!-- Модальное окно чата -->
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">👨‍💼</div>
+                    <div>
+                        <h3>МастерСтрой Консалтинг</h3>
+                        <p>Мы на связи | Готовы помочь с выбором проекта</p>
+                    </div>
+                </div>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-bubble">
+                        Здравствуйте! 👋<br>
+                        Я консультант компании МастерСтрой.<br>
+                        Чем могу помочь? Расскажите о вашем проекте, и я помогу подобрать лучшее решение!
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="quick-questions">
+                    <button class="quick-btn" data-question="Хочу построить дом">🏠 Хочу построить дом</button>
+                    <button class="quick-btn" data-question="Нужен ремонт">🔨 Нужен ремонт</button>
+                    <button class="quick-btn" data-question="Рассчитать стоимость">💰 Рассчитать стоимость</button>
+                    <button class="quick-btn" data-question="Хочу заказать проект">📐 Хочу заказать проект</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                    <button id="chatSend" class="chat-send">📤</button>
+                </div>
+                <div class="chat-footer-text">
+                    * Мы отвечаем в рабочее время: Пн-Пт 9:00-20:00
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/calculator.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

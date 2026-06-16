@@ -1,0 +1,206 @@
+﻿/* ======================== СТИЛИ ДЛЯ СТРАНИЦ УСЛУГ И ПРОЕКТОВ ======================== */
+.service-detail {
+    background: white;
+    border-radius: 32px;
+    padding: 48px;
+    margin: 32px 0;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+
+.service-detail-header {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    padding-bottom: 40px;
+    border-bottom: 2px solid #f0f4fa;
+}
+
+.service-detail-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+    .service-detail-image img {
+        width: 100%;
+        border-radius: 24px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+
+.service-detail-info {
+    flex: 1;
+}
+
+    .service-detail-info h1 {
+        font-size: 2.2rem;
+        color: #0b2b3b;
+        margin-bottom: 16px;
+    }
+
+.service-detail-price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #f5b042;
+    margin: 20px 0;
+}
+
+.service-features {
+    list-style: none;
+    margin: 20px 0;
+    padding: 0;
+}
+
+    .service-features li {
+        padding: 8px 0;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+        .service-features li::before {
+            content: "✅";
+        }
+
+.service-description-full {
+    line-height: 1.8;
+    margin: 30px 0;
+}
+
+    .service-description-full h2 {
+        color: #0b2b3b;
+        margin: 24px 0 16px;
+    }
+
+    .service-description-full h3 {
+        color: #f5b042;
+        margin: 20px 0 12px;
+    }
+
+    .service-description-full p {
+        margin-bottom: 16px;
+        color: #4a627a;
+    }
+
+.service-gallery {
+    margin: 40px 0;
+}
+
+    .service-gallery h3 {
+        margin-bottom: 20px;
+    }
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+    .gallery-grid img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 16px;
+        transition: transform 0.3s;
+    }
+
+        .gallery-grid img:hover {
+            transform: scale(1.05);
+        }
+
+.service-cta {
+    background: linear-gradient(135deg, #f5b04220, #f5b04210);
+    padding: 40px;
+    border-radius: 24px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+    .service-cta h3 {
+        margin-bottom: 20px;
+    }
+
+.back-link {
+    display: inline-block;
+    margin: 20px 0;
+    color: #f5b042;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+    .back-link:hover {
+        text-decoration: underline;
+        transform: translateX(-5px);
+    }
+
+/* Спецификации проектов */
+.project-specs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin: 30px 0;
+}
+
+.spec-item {
+    background: #f8f9fc;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+    .spec-item .label {
+        font-size: 13px;
+        color: #8a9bb0;
+        margin-bottom: 5px;
+    }
+
+    .spec-item .value {
+        font-size: 20px;
+        font-weight: bold;
+        color: #f5b042;
+    }
+
+/* Адаптация */
+@media (max-width: 768px) {
+    .service-detail {
+        padding: 24px;
+    }
+
+    .service-detail-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .service-detail-image {
+        min-width: auto;
+    }
+
+    .service-detail-info h1 {
+        font-size: 1.6rem;
+    }
+
+    .service-detail-price {
+        font-size: 1.5rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+        .gallery-grid img {
+            height: 180px;
+        }
+
+    .service-cta {
+        padding: 24px;
+    }
+
+    .project-specs {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .spec-item {
+        padding: 12px;
+    }
+}

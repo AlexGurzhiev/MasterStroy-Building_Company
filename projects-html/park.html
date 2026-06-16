@@ -1,0 +1,289 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таунхаус Парковый | МастерСтрой</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/service-pages.css">
+    <link rel="stylesheet" href="../css/chat.css">
+    <link rel="stylesheet" href="../css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .project-specs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+            margin: 30px 0;
+        }
+
+        .spec-item {
+            background: #f8f9fc;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+            .spec-item .label {
+                font-size: 13px;
+                color: #8a9bb0;
+                margin-bottom: 5px;
+            }
+
+            .spec-item .value {
+                font-size: 20px;
+                font-weight: bold;
+                color: #f5b042;
+            }
+
+        .plan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .plan-card {
+            background: #f8f9fc;
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+        }
+
+            .plan-card .icon {
+                font-size: 60px;
+                margin-bottom: 15px;
+            }
+
+            .plan-card h4 {
+                color: #f5b042;
+                margin-bottom: 10px;
+            }
+
+            .plan-card ul {
+                text-align: left;
+                list-style: none;
+                padding: 0;
+            }
+
+                .plan-card ul li {
+                    padding: 5px 0;
+                    border-bottom: 1px solid #e0e7f0;
+                }
+
+                    .plan-card ul li:before {
+                        content: "•";
+                        color: #f5b042;
+                        margin-right: 10px;
+                        font-weight: bold;
+                    }
+
+        .complex-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .complex-feature {
+            background: #f5b04210;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+            .complex-feature .icon {
+                font-size: 32px;
+            }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo-area">
+                <div class="logo">
+                    <a href="../index.html" class="logo-link">
+                        <img src="../images/logo.png" alt="МастерСтрой" class="logo-img" onerror="this.src='https://placehold.co/50x50/f5b042/white?text=MS'">
+                        <div class="logo-text">
+                            <h1>МастерСтрой</h1>
+                            <p>строим с душой с 2010 года</p>
+                        </div>
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+            <div class="nav-links">
+                <a href="../index.html">Главная</a>
+                <a href="../services.html">Услуги</a>
+                <a href="../projects.html" class="active">Наши проекты</a>
+                <a href="../estimate.html">Калькулятор сметы</a>
+                <a href="../about.html">О компании</a>
+                <a href="../contacts.html">Контакты</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <a href="../projects.html" class="back-link">← Назад к проектам</a>
+
+        <div class="service-detail">
+            <div class="service-detail-header">
+                <div class="service-detail-image">
+                    <img src="../images/projects/townhouse.jpg" alt="Таунхаус" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Таунхаус'">
+                </div>
+                <div class="service-detail-info">
+                    <h1>Таунхаус «Парковый»</h1>
+                    <div class="service-detail-price">от 5 900 000 ₽</div>
+                    <ul class="service-features">
+                        <li>📍 Московская область, г. Видное</li>
+                        <li>🏠 Общая площадь: 140 м²</li>
+                        <li>📐 Участок: 4 сотки</li>
+                        <li>⏱️ Срок строительства: 5 месяцев</li>
+                        <li>🏗️ Материал: монолит</li>
+                    </ul>
+                    <button class="btn" onclick="showOrderForm()">Хочу такой же →</button>
+                </div>
+            </div>
+
+            <div class="project-specs">
+                <div class="spec-item"><div class="label">Общая площадь</div><div class="value">140 м²</div></div>
+                <div class="spec-item"><div class="label">Количество комнат</div><div class="value">3</div></div>
+                <div class="spec-item"><div class="label">Санузлы</div><div class="value">2</div></div>
+                <div class="spec-item"><div class="label">Парковка</div><div class="value">1 машиноместо</div></div>
+                <div class="spec-item"><div class="label">Приватный двор</div><div class="value">30 м²</div></div>
+            </div>
+
+            <div class="service-description-full">
+                <h2>Описание проекта</h2>
+                <p>Современный таунхаус в комплексе из 6 домов. Закрытая территория с видеонаблюдением, детская площадка, гостевой паркинг. Идеальный вариант для семьи с детьми, желающих жить в комфортном и безопасном районе с развитой инфраструктурой.</p>
+
+                <h3>Преимущества комплекса</h3>
+                <div class="complex-features">
+                    <div class="complex-feature">
+                        <div class="icon">🏡</div>
+                        <h4>Закрытая территория</h4>
+                        <p>Охраняемый въезд</p>
+                    </div>
+                    <div class="complex-feature">
+                        <div class="icon">🌳</div>
+                        <h4>Детская площадка</h4>
+                        <p>Современное оборудование</p>
+                    </div>
+                    <div class="complex-feature">
+                        <div class="icon">🅿️</div>
+                        <h4>Гостевой паркинг</h4>
+                        <p>Бесплатные места</p>
+                    </div>
+                    <div class="complex-feature">
+                        <div class="icon">📹</div>
+                        <h4>Видеонаблюдение</h4>
+                        <p>Круглосуточный контроль</p>
+                    </div>
+                    <div class="complex-feature">
+                        <div class="icon">🔑</div>
+                        <h4>Клубный дом</h4>
+                        <p>Место для встреч</p>
+                    </div>
+                </div>
+
+                <h3>Планировка (3 уровня)</h3>
+                <div class="plan-grid">
+                    <div class="plan-card">
+                        <div class="icon">🏠</div>
+                        <h4>1 этаж</h4>
+                        <ul>
+                            <li>Гостиная-столовая (35 м²)</li>
+                            <li>Кухня</li>
+                            <li>Санузел</li>
+                            <li>Кладовая</li>
+                            <li>Выход в приватный двор</li>
+                        </ul>
+                    </div>
+                    <div class="plan-card">
+                        <div class="icon">🛏️</div>
+                        <h4>2 этаж</h4>
+                        <ul>
+                            <li>3 спальни</li>
+                            <li>Ванная комната</li>
+                            <li>Гардеробная</li>
+                        </ul>
+                    </div>
+                    <div class="plan-card">
+                        <div class="icon">🏗️</div>
+                        <h4>Мансарда</h4>
+                        <ul>
+                            <li>Кабинет</li>
+                            <li>Комната отдыха</li>
+                            <li>Зона для хобби</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-cta">
+                <h3>Хотите посмотреть таунхаус?</h3>
+                <button class="btn" onclick="showOrderForm()">Записаться на просмотр →</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>🏗️ МастерСтрой — строим будущее вместе</div>
+                <div>📱 +7 (495) 123-45-67</div>
+                <div>✉️ master@stroy.ru</div>
+            </div>
+            <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="chat-button" id="chatButton">
+        <div class="chat-button-icon">💬</div>
+        <div class="chat-button-text">Напишите нам</div>
+    </div>
+
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">👨‍💼</div>
+                    <div><h3>МастерСтрой Консалтинг</h3><p>Мы на связи</p></div>
+                </div>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-bubble">Вас заинтересовал таунхаус? Расскажите о ваших пожеланиях!</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <div class="quick-questions">
+                    <button class="quick-btn" data-question="Хочу таунхаус">🏘️ Хочу таунхаус</button>
+                    <button class="quick-btn" data-question="Записаться на просмотр">👀 Записаться на просмотр</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                    <button id="chatSend" class="chat-send">📤</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/calculator.js"></script>
+    <script src="../js/chat.js"></script>
+    <script src="../js/menu.js"></script>
+    <script src="../js/form.js"></script>
+    <script src="../js/main.js"></script>
+
+    <script>
+        function showOrderForm() {
+            alert('✅ Заявка принята! Организуем просмотр в удобное время.');
+        }
+    </script>
+</body>
+</html>

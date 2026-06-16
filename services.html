@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги | МастерСтрой</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/calculator.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <style>
+        /* Стили для карточек услуг с фото */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+            margin-top: 32px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+            .service-card:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 16px 32px rgba(0,0,0,0.12);
+            }
+
+        .service-image {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+        }
+
+            .service-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.5s ease;
+            }
+
+        .service-card:hover .service-image img {
+            transform: scale(1.08);
+        }
+
+        .service-content {
+            padding: 24px;
+        }
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .service-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #0b2b3b;
+            margin-bottom: 12px;
+        }
+
+        .service-description {
+            color: #4a627a;
+            margin-bottom: 16px;
+            line-height: 1.5;
+        }
+
+        .service-price {
+            display: inline-block;
+            background: #f5b04220;
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-weight: 700;
+            color: #e09d2c;
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .service-image {
+                height: 180px;
+            }
+        }
+        .service-card-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .service-card-link:hover .service-card {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+        }
+
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-image {
+            height: 200px;
+            overflow: hidden;
+        }
+
+            .service-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.5s ease;
+            }
+
+        .service-card:hover .service-image img {
+            transform: scale(1.05);
+        }
+
+        .service-content {
+            padding: 24px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-price {
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="images\logo.jpg" alt="МастерСтрой" class="logo-img">
+                    <div class="logo-text">
+                        <h1>МастерСтрой</h1>
+                        <p>строим с душой с 2010 года</p>
+                    </div>
+                    <div class="nav-links">
+                        <a href="index.html" class="nav-link">Главная</a>
+                        <a href="services.html" class="nav-link active">Услуги</a>
+                        <a href="projects.html" class="nav-link">Наши проекты</a>
+                        <a href="estimate.html" class="nav-link">Калькулятор сметы</a>
+                        <a href="about.html" class="nav-link">О компании</a>
+                        <a href="contacts.html" class="nav-link">Контакты</a>
+                    </div>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+    </header>
+
+    <main class="container">
+        <div class="section">
+            <h2 class="section-title">Наши услуги</h2>
+
+            <div class="services-grid">
+                <a href="services-html\construction.html" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images\services\Podkluch.jpg" alt="Строительство домов" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Строительство+домов'">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">🏗️</div>
+                            <h3 class="service-title">Строительство домов "под ключ"</h3>
+                            <p class="service-description">Кирпич, газоблок, монолит. Полный цикл работ.</p>
+                            <div class="service-price">от 45 000 ₽/м²</div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services-html\renovation.html" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images/services/otdelka.jpg" alt="Коммерческое строительство" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Коммерческое+строительство'">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">🔨</div>
+                            <h3 class="service-title">Отделка и ремонт</h3>
+                            <p class="service-description">Внутренняя и наружная отделка любой сложности.</p>
+                            <div class="service-price">от 12 000 ₽/м²</div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services-html\foundation.html" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images\services\fundamentnieraboty.jpg" alt="Фундаментные работы" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Фундаментные+работы'">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">🏗️</div>
+                            <h3 class="service-title">Фундаментные работы</h3>
+                            <p class="service-description">Ленточный, плитный, свайный фундамент.</p>
+                            <div class="service-price">от 550 000 ₽</div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services-html\roofing.html" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images\services\krovlya.jpg" alt="Кровельные работы" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Кровельные+работы'">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">🏠</div>
+                            <h3 class="service-title">Кровельные работы</h3>
+                            <p class="service-description">Металлочерепица, мягкая кровля, фальцевая.</p>
+                            <div class="service-price">от 2 500 ₽/м²</div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services-html\engineering.html" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images/services/engineering.jpg" alt="Инженерные сети" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Инженерные+сети'">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">⚡</div>
+                            <h3 class="service-title">Инженерные сети</h3>
+                            <p class="service-description">Электрика, отопление, водоснабжение.</p>
+                            <div class="service-price">под ключ</div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services-html\commercial.html" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images/services/commercial.jpg" alt="Коммерческое строительство" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Коммерческое+строительство'">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">🏢</div>
+                            <h3 class="service-title">Коммерческое строительство</h3>
+                            <p class="service-description">Магазины, склады, офисы, рестораны.</p>
+                            <div class="service-price">индивидуально</div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>🏗️ МастерСтрой — строим будущее вместе</div>
+                <div>📱 +7 (495) 123-45-67</div>
+                <div>✉️ master@stroy.ru</div>
+            </div>
+            <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+        </div>
+    </footer>
+    <!-- Плавающая кнопка чата -->
+    <div class="chat-button" id="chatButton">
+        <div class="chat-button-icon">💬</div>
+        <div class="chat-button-text">Напишите нам</div>
+    </div>
+
+    <!-- Модальное окно чата -->
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">👨‍💼</div>
+                    <div>
+                        <h3>МастерСтрой Консалтинг</h3>
+                        <p>Мы на связи | Готовы помочь с выбором проекта</p>
+                    </div>
+                </div>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-bubble">
+                        Здравствуйте! 👋<br>
+                        Я консультант компании МастерСтрой.<br>
+                        Чем могу помочь? Расскажите о вашем проекте, и я помогу подобрать лучшее решение!
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="quick-questions">
+                    <button class="quick-btn" data-question="Хочу построить дом">🏠 Хочу построить дом</button>
+                    <button class="quick-btn" data-question="Нужен ремонт">🔨 Нужен ремонт</button>
+                    <button class="quick-btn" data-question="Рассчитать стоимость">💰 Рассчитать стоимость</button>
+                    <button class="quick-btn" data-question="Хочу заказать проект">📐 Хочу заказать проект</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                    <button id="chatSend" class="chat-send">📤</button>
+                </div>
+                <div class="chat-footer-text">
+                    * Мы отвечаем в рабочее время: Пн-Пт 9:00-20:00
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/calculator.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

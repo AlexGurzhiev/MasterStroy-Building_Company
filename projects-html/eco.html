@@ -1,0 +1,330 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дом Эко-стиль | МастерСтрой</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/service-pages.css">
+    <link rel="stylesheet" href="../css/chat.css">
+    <link rel="stylesheet" href="../css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .project-specs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+            margin: 30px 0;
+        }
+
+        .spec-item {
+            background: #f8f9fc;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+            .spec-item .label {
+                font-size: 13px;
+                color: #8a9bb0;
+                margin-bottom: 5px;
+            }
+
+            .spec-item .value {
+                font-size: 20px;
+                font-weight: bold;
+                color: #f5b042;
+            }
+
+        .eco-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .eco-feature {
+            background: #f8f9fc;
+            padding: 20px;
+            border-radius: 16px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+            .eco-feature:hover {
+                transform: translateY(-5px);
+            }
+
+            .eco-feature .icon {
+                font-size: 45px;
+                margin-bottom: 10px;
+            }
+
+            .eco-feature h4 {
+                color: #f5b042;
+                margin-bottom: 10px;
+            }
+
+        .plan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .plan-card {
+            background: #f8f9fc;
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+        }
+
+            .plan-card .icon {
+                font-size: 60px;
+                margin-bottom: 15px;
+            }
+
+            .plan-card h4 {
+                color: #f5b042;
+                margin-bottom: 10px;
+            }
+
+            .plan-card ul {
+                text-align: left;
+                list-style: none;
+                padding: 0;
+            }
+
+                .plan-card ul li {
+                    padding: 5px 0;
+                    border-bottom: 1px solid #e0e7f0;
+                }
+
+                    .plan-card ul li:before {
+                        content: "•";
+                        color: #f5b042;
+                        margin-right: 10px;
+                        font-weight: bold;
+                    }
+
+        .green-badge {
+            background: #2e7d32;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            display: inline-block;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo-area">
+                <div class="logo">
+                    <a href="../index.html" class="logo-link">
+                        <img src="../images/logo.png" alt="МастерСтрой" class="logo-img" onerror="this.src='https://placehold.co/50x50/f5b042/white?text=MS'">
+                        <div class="logo-text">
+                            <h1>МастерСтрой</h1>
+                            <p>строим с душой с 2010 года</p>
+                        </div>
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+            <div class="nav-links">
+                <a href="../index.html">Главная</a>
+                <a href="../services.html">Услуги</a>
+                <a href="../projects.html" class="active">Наши проекты</a>
+                <a href="../estimate.html">Калькулятор сметы</a>
+                <a href="../about.html">О компании</a>
+                <a href="../contacts.html">Контакты</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <a href="../projects.html" class="back-link">← Назад к проектам</a>
+
+        <div class="service-detail">
+            <div class="service-detail-header">
+                <div class="service-detail-image">
+                    <img src="../images/projects/eco.jpg" alt="Дом Эко-стиль" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Дом+Эко-стиль'">
+                </div>
+                <div class="service-detail-info">
+                    <h1>Дом «Эко-стиль» <span class="green-badge">🌱 ЭКО</span></h1>
+                    <div class="service-detail-price">от 11 500 000 ₽</div>
+                    <ul class="service-features">
+                        <li>📍 Московская область, Звенигородский р-н</li>
+                        <li>🏠 Общая площадь: 260 м²</li>
+                        <li>📐 Участок: 15 соток</li>
+                        <li>⏱️ Срок строительства: 8 месяцев</li>
+                        <li>🏗️ Материал: клееный брус</li>
+                    </ul>
+                    <button class="btn" onclick="showOrderForm()">Хочу такой же дом →</button>
+                </div>
+            </div>
+
+            <div class="project-specs">
+                <div class="spec-item"><div class="label">Общая площадь</div><div class="value">260 м²</div></div>
+                <div class="spec-item"><div class="label">Жилая площадь</div><div class="value">195 м²</div></div>
+                <div class="spec-item"><div class="label">Количество комнат</div><div class="value">5</div></div>
+                <div class="spec-item"><div class="label">Санузлы</div><div class="value">3</div></div>
+                <div class="spec-item"><div class="label">Гараж</div><div class="value">на 2 авто</div></div>
+                <div class="spec-item"><div class="label">Сауна</div><div class="value">есть</div></div>
+            </div>
+
+            <div class="service-description-full">
+                <h2>Описание проекта</h2>
+                <p>Экологичный дом из клееного бруса с системой "Умный дом" и энергосберегающими технологиями. Идеальное место для здорового образа жизни в гармонии с природой. Дом оснащен современными эко-технологиями, позволяющими существенно экономить на коммунальных платежах.</p>
+
+                <div style="background: #e8f5e9; padding: 20px; border-radius: 16px; margin: 20px 0;">
+                    <h3 style="color: #2e7d32;">🌿 Эко-сертификация</h3>
+                    <p>Проект соответствует мировым стандартам экологического строительства. Используются только натуральные и безопасные материалы.</p>
+                </div>
+
+                <h3>Эко-технологии</h3>
+                <div class="eco-features">
+                    <div class="eco-feature">
+                        <div class="icon">☀️</div>
+                        <h4>Солнечные панели</h4>
+                        <p>Экономия до 40% электроэнергии. Окупаются за 5-7 лет.</p>
+                    </div>
+                    <div class="eco-feature">
+                        <div class="icon">💧</div>
+                        <h4>Сбор дождевой воды</h4>
+                        <p>Использование для полива и технических нужд. Экономия до 30% воды.</p>
+                    </div>
+                    <div class="eco-feature">
+                        <div class="icon">🔥</div>
+                        <h4>Тепловой насос</h4>
+                        <p>Энергоэффективное отопление. Снижает расходы на отопление в 3-4 раза.</p>
+                    </div>
+                    <div class="eco-feature">
+                        <div class="icon">🌬️</div>
+                        <h4>Рекуперация</h4>
+                        <p>Приточная вентиляция с рекуперацией тепла. Экономия до 50% тепла.</p>
+                    </div>
+                    <div class="eco-feature">
+                        <div class="icon">📱</div>
+                        <h4>Умный дом</h4>
+                        <p>Полная автоматизация: управление со смартфона, контроль энергопотребления.</p>
+                    </div>
+                </div>
+
+                <h3>Планировка</h3>
+                <div class="plan-grid">
+                    <div class="plan-card">
+                        <div class="icon">🏠</div>
+                        <h4>1 этаж</h4>
+                        <ul>
+                            <li>Гостиная с камином (50 м²)</li>
+                            <li>Кухня</li>
+                            <li>Столовая</li>
+                            <li>Санузел</li>
+                            <li>Сауна</li>
+                            <li>Техническое помещение</li>
+                        </ul>
+                    </div>
+                    <div class="plan-card">
+                        <div class="icon">🛏️</div>
+                        <h4>2 этаж</h4>
+                        <ul>
+                            <li>Мастер-спальня с гардеробной</li>
+                            <li>4 спальни</li>
+                            <li>2 санузла</li>
+                            <li>Балкон с видом на лес</li>
+                        </ul>
+                    </div>
+                    <div class="plan-card">
+                        <div class="icon">🚗</div>
+                        <h4>Цоколь</h4>
+                        <ul>
+                            <li>Гараж</li>
+                            <li>Бильярдная</li>
+                            <li>Тренажёрный зал</li>
+                            <li>Технические помещения</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Преимущества</h3>
+                <ul>
+                    <li>🍃 Экологичность материалов</li>
+                    <li>💰 Низкие эксплуатационные расходы</li>
+                    <li>🏡 Уникальный дизайн-проект</li>
+                    <li>🌳 Участок с ландшафтным дизайном</li>
+                    <li>🔊 Отличная звукоизоляция</li>
+                    <li>🔥 Энергоэффективность класса А+</li>
+                </ul>
+            </div>
+
+            <div class="service-cta">
+                <h3>🌿 Хотите экодом?</h3>
+                <p>Получите консультацию по эко-строительству и расчет энергоэффективности</p>
+                <button class="btn" onclick="showOrderForm()">Получить консультацию →</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>🏗️ МастерСтрой — строим будущее вместе</div>
+                <div>📱 +7 (495) 123-45-67</div>
+                <div>✉️ master@stroy.ru</div>
+            </div>
+            <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="chat-button" id="chatButton">
+        <div class="chat-button-icon">💬</div>
+        <div class="chat-button-text">Напишите нам</div>
+    </div>
+
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">👨‍💼</div>
+                    <div><h3>МастерСтрой Консалтинг</h3><p>Мы на связи</p></div>
+                </div>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-bubble">Вас заинтересовал эко-дом? Расскажите о ваших пожеланиях!</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <div class="quick-questions">
+                    <button class="quick-btn" data-question="Хочу экодом">🌿 Хочу экодом</button>
+                    <button class="quick-btn" data-question="Расчет энергоэффективности">📊 Расчет энергоэффективности</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                    <button id="chatSend" class="chat-send">📤</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/calculator.js"></script>
+    <script src="../js/chat.js"></script>
+    <script src="../js/menu.js"></script>
+    <script src="../js/form.js"></script>
+    <script src="../js/main.js"></script>
+
+    <script>
+        function showOrderForm() {
+            alert('✅ Заявка принята! Наш архитектор свяжется с вами.');
+        }
+    </script>
+</body>
+</html>

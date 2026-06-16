@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор сметы | МастерСтрой</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/calculator.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="images\logo.jpg" alt="МастерСтрой" class="logo-img">
+                    <div class="logo-text">
+                        <h1>МастерСтрой</h1>
+                        <p>строим с душой с 2010 года</p>
+                    </div>
+                    <div class="nav-links">
+                        <a href="index.html" class="nav-link">Главная</a>
+                        <a href="services.html" class="nav-link">Услуги</a>
+                        <a href="projects.html" class="nav-link">Наши проекты</a>
+                        <a href="estimate.html" class="nav-link active">Калькулятор сметы</a>
+                        <a href="about.html" class="nav-link">О компании</a>
+                        <a href="contacts.html" class="nav-link">Контакты</a>
+                    </div>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+    </header>
+
+    <main class="container">
+        <div class="section">
+            <h2 class="section-title">🧮 Калькулятор сметы строительства</h2>
+            <div class="calculator-wrap">
+                <div class="form-group">
+                    <label>Тип объекта</label>
+                    <select id="objectType">
+                        <option value="house">Жилой дом (коттедж)</option>
+                        <option value="cottage">Таунхаус / дача</option>
+                        <option value="repair">Капитальный ремонт квартиры</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Общая площадь (м²)</label>
+                    <input type="number" id="area" value="120" step="10" min="30">
+                </div>
+                <div class="form-group">
+                    <label>Тип фундамента</label>
+                    <select id="foundation">
+                        <option value="strip">Ленточный</option>
+                        <option value="slab">Монолитная плита</option>
+                        <option value="pile">Свайно-винтовой</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Отделка</label>
+                    <select id="finishing">
+                        <option value="rough">Черновая</option>
+                        <option value="standard">Стандарт (под ключ)</option>
+                        <option value="premium">Премиум</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Дополнительные опции</label>
+                    <div class="options-group">
+                        <label><input type="checkbox" id="opt_roof"> Кровля (металлочерепица) +250 ₽/м²</label>
+                        <label><input type="checkbox" id="opt_heating"> Отопление +1800 ₽/м²</label>
+                        <label><input type="checkbox" id="opt_landscape"> Ландшафтный дизайн +120 000 ₽</label>
+                    </div>
+                </div>
+                <button id="calcBtn" class="btn">Рассчитать стоимость</button>
+
+                <div id="estimateResult" class="price-row">
+                    <span style="font-weight:600;">💰 Итоговая смета:</span>
+                    <span class="total-price" id="totalAmount">0 ₽</span>
+                </div>
+                <div id="detailInfo" class="detail-info"></div>
+            </div>
+            <div class="calc-note">* Калькулятор дает предварительную оценку. Точная смета после выезда инженера бесплатно.</div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>🏗️ МастерСтрой — строим будущее вместе</div>
+                <div>📱 +7 (495) 123-45-67</div>
+                <div>✉️ master@stroy.ru</div>
+            </div>
+            <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+        </div>
+    </footer>
+    <!-- Плавающая кнопка чата -->
+    <div class="chat-button" id="chatButton">
+        <div class="chat-button-icon">💬</div>
+        <div class="chat-button-text">Напишите нам</div>
+    </div>
+
+    <!-- Модальное окно чата -->
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">👨‍💼</div>
+                    <div>
+                        <h3>МастерСтрой Консалтинг</h3>
+                        <p>Мы на связи | Готовы помочь с выбором проекта</p>
+                    </div>
+                </div>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-bubble">
+                        Здравствуйте! 👋<br>
+                        Я консультант компании МастерСтрой.<br>
+                        Чем могу помочь? Расскажите о вашем проекте, и я помогу подобрать лучшее решение!
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="quick-questions">
+                    <button class="quick-btn" data-question="Хочу построить дом">🏠 Хочу построить дом</button>
+                    <button class="quick-btn" data-question="Нужен ремонт">🔨 Нужен ремонт</button>
+                    <button class="quick-btn" data-question="Рассчитать стоимость">💰 Рассчитать стоимость</button>
+                    <button class="quick-btn" data-question="Хочу заказать проект">📐 Хочу заказать проект</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                    <button id="chatSend" class="chat-send">📤</button>
+                </div>
+                <div class="chat-footer-text">
+                    * Мы отвечаем в рабочее время: Пн-Пт 9:00-20:00
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/calculator.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

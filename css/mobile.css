@@ -1,0 +1,288 @@
+/* ======================== МОБИЛЬНАЯ АДАПТАЦИЯ ======================== */
+/* Планшеты и мобильные устройства */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 18px;
+    }
+
+    .header-flex {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .logo-img {
+        height: 40px;
+        max-width: 40px;
+    }
+
+    .logo-text h1 {
+        font-size: 1.3rem;
+    }
+
+    .logo-text p {
+        font-size: 0.7rem;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: #0b2b3b;
+        flex-direction: column;
+        padding: 20px;
+        gap: 16px;
+        text-align: center;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        z-index: 99;
+    }
+
+        .nav-links.show {
+            display: flex;
+        }
+
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .hero {
+        padding: 32px 24px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero-icon {
+        font-size: 70px;
+    }
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .services-grid {
+        gap: 20px;
+    }
+
+    .service-card {
+        padding: 20px 16px;
+    }
+
+    .calculator-wrap {
+        padding: 20px;
+    }
+
+    .price-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .total-price {
+        font-size: 1.5rem;
+    }
+
+    .options-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        padding: 24px;
+    }
+
+    .contacts-flex {
+        flex-direction: column;
+    }
+
+    .contact-info, .contact-form {
+        padding: 24px;
+    }
+
+    .stats {
+        gap: 16px;
+    }
+
+    .stat {
+        padding: 16px;
+    }
+
+    .footer-grid {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Мобильные стили чата */
+    .chat-button {
+        bottom: 20px;
+        right: 20px;
+        padding: 12px 20px;
+    }
+
+    .chat-button-text {
+        font-size: 14px;
+    }
+
+    .chat-modal {
+        bottom: 80px;
+        right: 20px;
+        left: 20px;
+        width: auto;
+        max-width: none;
+    }
+
+    .quick-questions {
+        flex-wrap: wrap;
+    }
+
+    .quick-btn {
+        font-size: 11px;
+        padding: 6px 12px;
+    }
+}
+
+/* Маленькие телефоны (до 480px) */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .logo-img {
+        height: 35px;
+        max-width: 35px;
+    }
+
+    .logo-text h1 {
+        font-size: 1.1rem;
+    }
+
+    .logo-text p {
+        font-size: 0.6rem;
+    }
+
+    .hero {
+        padding: 24px 20px;
+    }
+
+    .hero-text h2 {
+        font-size: 1.5rem;
+    }
+
+    .section-title {
+        font-size: 1.4rem;
+        padding-left: 15px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px 14px;
+        font-size: 0.9rem;
+    }
+
+    .price-row {
+        padding: 16px;
+    }
+
+    .total-price {
+        font-size: 1.3rem;
+    }
+
+    .detail-info {
+        font-size: 0.8rem;
+        padding: 12px;
+    }
+
+    .stats {
+        flex-direction: column;
+    }
+
+    .about-badge {
+        min-width: auto;
+        font-size: 1rem;
+    }
+}
+
+/* Горизонтальная ориентация на телефонах */
+@media (max-width: 768px) and (orientation: landscape) {
+    .nav-links {
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+    .chat-messages {
+        max-height: 40vh;
+    }
+}
+
+/* Планшеты в портретной ориентации */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        padding: 0 32px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Сенсорные устройства */
+@media (hover: none) and (pointer: coarse) {
+    .nav-links a,
+    .btn,
+    .service-card,
+    .quick-btn {
+        cursor: default;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    select, input, textarea {
+        font-size: 16px;
+        min-height: 44px;
+    }
+}
+
+/* Анимация мобильного меню */
+.nav-links {
+    transition: all 0.3s ease;
+}
+
+    .nav-links.show {
+        animation: slideDown 0.3s ease;
+    }
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

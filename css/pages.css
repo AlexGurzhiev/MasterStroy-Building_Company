@@ -1,0 +1,78 @@
+/* ======================== —“–¿Õ»÷¿ œ–Œ≈ “Œ¬ ======================== */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 32px;
+    margin-top: 32px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+    .project-card:hover {
+        transform: translateY(-8px);
+    }
+
+.project-image {
+    height: 250px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    color: white;
+}
+
+.project-info {
+    padding: 24px;
+}
+
+    .project-info h3 {
+        font-size: 1.5rem;
+        margin-bottom: 12px;
+        color: #0b2b3b;
+    }
+
+.project-details {
+    display: flex;
+    gap: 16px;
+    margin: 16px 0;
+    flex-wrap: wrap;
+}
+
+    .project-details span {
+        background: #f0f4fa;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+    }
+
+.btn-small {
+    display: inline-block;
+    background: #f5b042;
+    color: #1e2a3e;
+    padding: 10px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 16px;
+    transition: 0.2s;
+}
+
+    .btn-small:hover {
+        background: #e09d2c;
+        transform: translateY(-2px);
+    }
+
+.cta-banner {
+    margin-top: 48px;
+    text-align: center;
+    background: linear-gradient(135deg, #f5b04220, #f5b04210);
+    padding: 32px;
+    border-radius: 32px;
+}

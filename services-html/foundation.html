@@ -1,0 +1,248 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фундаментные работы | МастерСтрой</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/service-pages.css">
+    <link rel="stylesheet" href="../css/chat.css">
+    <link rel="stylesheet" href="../css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .foundation-types {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .foundation-card {
+            background: #f8f9fc;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+            .foundation-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .foundation-card .icon {
+                font-size: 50px;
+                margin-bottom: 15px;
+            }
+
+            .foundation-card h3 {
+                color: #f5b042;
+                margin-bottom: 10px;
+            }
+
+            .foundation-card .price {
+                font-size: 22px;
+                font-weight: bold;
+                margin: 15px 0;
+                color: #0b2b3b;
+            }
+
+        .foundation-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .foundation-step {
+            background: #f8f9fc;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+            .foundation-step .num {
+                font-size: 28px;
+                font-weight: bold;
+                color: #f5b042;
+            }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo-area">
+                <div class="logo">
+                    <a href="../index.html" class="logo-link">
+                        <img src="../images/logo.png" alt="МастерСтрой" class="logo-img" onerror="this.src='https://placehold.co/50x50/f5b042/white?text=MS'">
+                        <div class="logo-text">
+                            <h1>МастерСтрой</h1>
+                            <p>строим с душой с 2010 года</p>
+                        </div>
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+            <div class="nav-links">
+                <a href="../index.html">Главная</a>
+                <a href="../services.html" class="active">Услуги</a>
+                <a href="../projects.html">Наши проекты</a>
+                <a href="../estimate.html">Калькулятор сметы</a>
+                <a href="../about.html">О компании</a>
+                <a href="../contacts.html">Контакты</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <a href="../services.html" class="back-link">← Назад к услугам</a>
+
+        <div class="service-detail">
+            <div class="service-detail-header">
+                <div class="service-detail-image">
+                    <img src="../images/services/fundamentnieraboty.jpg" alt="Инженерные сети" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Фундаментные работы'">
+                </div>
+                <div class="service-detail-info">
+                    <h1>Фундаментные работы</h1>
+                    <div class="service-detail-price">от 550 000 ₽</div>
+                    <ul class="service-features">
+                        <li>🏗️ Любой тип фундамента</li>
+                        <li>📊 Геология участка в подарок</li>
+                        <li>✅ Гарантия 15 лет</li>
+                        <li>🚛 Собственный автопарк</li>
+                        <li>🔬 Контроль качества на всех этапах</li>
+                    </ul>
+                    <button class="btn" onclick="showOrderForm()">Заказать расчёт →</button>
+                </div>
+            </div>
+
+            <div class="service-description-full">
+                <h2>Типы фундаментов</h2>
+
+                <div class="foundation-types">
+                    <div class="foundation-card">
+                        <div class="icon">🏠</div>
+                        <h3>Ленточный</h3>
+                        <div class="price">от 450 000 ₽</div>
+                        <p>Для кирпичных и каменных домов. Самый надёжный и популярный тип.</p>
+                        <div style="font-size: 13px; color: #8a9bb0;">Глубина: 1.2-1.5м</div>
+                    </div>
+                    <div class="foundation-card">
+                        <div class="icon">🏗️</div>
+                        <h3>Плитный</h3>
+                        <div class="price">от 800 000 ₽</div>
+                        <p>Для сложных грунтов. Монолитная плита - максимальная надёжность.</p>
+                        <div style="font-size: 13px; color: #8a9bb0;">Толщина: 250-400мм</div>
+                    </div>
+                    <div class="foundation-card">
+                        <div class="icon">🔩</div>
+                        <h3>Свайно-винтовой</h3>
+                        <div class="price">от 350 000 ₽</div>
+                        <p>Для лёгких построек и сложных участков. Быстрый монтаж.</p>
+                        <div style="font-size: 13px; color: #8a9bb0;">Глубина: 1.5-3.5м</div>
+                    </div>
+                </div>
+
+                <h3>Этапы работ:</h3>
+                <div class="foundation-steps">
+                    <div class="foundation-step">
+                        <div class="num">1</div>
+                        <h4>Осмотр</h4>
+                        <p>Выезд специалиста</p>
+                    </div>
+                    <div class="foundation-step">
+                        <div class="num">2</div>
+                        <h4>Геология</h4>
+                        <p>Исследования участка</p>
+                    </div>
+                    <div class="foundation-step">
+                        <div class="num">3</div>
+                        <h4>Проект</h4>
+                        <p>Разработка фундамента</p>
+                    </div>
+                    <div class="foundation-step">
+                        <div class="num">4</div>
+                        <h4>Земляные</h4>
+                        <p>Разметка и выемка</p>
+                    </div>
+                    <div class="foundation-step">
+                        <div class="num">5</div>
+                        <h4>Заливка</h4>
+                        <p>Бетонные работы</p>
+                    </div>
+                    <div class="foundation-step">
+                        <div class="num">6</div>
+                        <h4>Гидроизоляция</h4>
+                        <p>Защита от влаги</p>
+                    </div>
+                </div>
+
+                <div class="service-cta">
+                    <h3>Хотите надёжный фундамент?</h3>
+                    <p>Закажите бесплатный выезд специалиста для осмотра участка</p>
+                    <button class="btn" onclick="showOrderForm()">Вызвать замерщика →</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>🏗️ МастерСтрой — строим будущее вместе</div>
+                <div>📱 +7 (495) 123-45-67</div>
+                <div>✉️ master@stroy.ru</div>
+            </div>
+            <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="chat-button" id="chatButton">
+        <div class="chat-button-icon">💬</div>
+        <div class="chat-button-text">Напишите нам</div>
+    </div>
+
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">👨‍💼</div>
+                    <div><h3>МастерСтрой Консалтинг</h3><p>Мы на связи</p></div>
+                </div>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-bubble">Здравствуйте! Какой тип фундамента вас интересует?</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <div class="quick-questions">
+                    <button class="quick-btn" data-question="Ленточный фундамент">🏠 Ленточный</button>
+                    <button class="quick-btn" data-question="Плитный фундамент">🏗️ Плитный</button>
+                    <button class="quick-btn" data-question="Свайный фундамент">🔩 Свайный</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                    <button id="chatSend" class="chat-send">📤</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/calculator.js"></script>
+    <script src="../js/chat.js"></script>
+    <script src="../js/menu.js"></script>
+    <script src="../js/form.js"></script>
+    <script src="../js/main.js"></script>
+
+    <script>
+        function showOrderForm() {
+            alert('✅ Заявка принята!\n\nСпециалист свяжется с вами для выбора удобного времени выезда.\n\nТелефон: +7 (495) 123-45-67');
+        }
+    </script>
+</body>
+</html>

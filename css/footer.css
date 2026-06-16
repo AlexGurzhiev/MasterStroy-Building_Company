@@ -1,0 +1,22 @@
+/* ======================== œŒƒ¬¿À —¿…“¿ ======================== */
+footer {
+	background: #0b2b3b;
+	color: #cddce9;
+	padding: 32px 0;
+	margin-top: 60px;
+}
+
+.footer-grid {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 24px;
+}
+
+.footer-copy {
+	text-align: center;
+	margin-top: 28px;
+	font-size: 0.85rem;
+	border-top: 1px solid #2c4b5a;
+	padding-top: 20px;
+}

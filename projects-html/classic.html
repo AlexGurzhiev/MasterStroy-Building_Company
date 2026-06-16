@@ -1,0 +1,253 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дом Классический | МастерСтрой</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/service-pages.css">
+    <link rel="stylesheet" href="../css/chat.css">
+    <link rel="stylesheet" href="../css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .project-specs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+            margin: 30px 0;
+        }
+        .spec-item {
+            background: #f8f9fc;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .spec-item .label {
+            font-size: 13px;
+            color: #8a9bb0;
+            margin-bottom: 5px;
+        }
+        .spec-item .value {
+            font-size: 20px;
+            font-weight: bold;
+            color: #f5b042;
+        }
+        .plan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        .plan-card {
+            background: #f8f9fc;
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+        }
+        .plan-card .icon {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+        .plan-card h4 {
+            color: #f5b042;
+            margin-bottom: 10px;
+        }
+        .plan-card ul {
+            text-align: left;
+            list-style: none;
+            padding: 0;
+        }
+        .plan-card ul li {
+            padding: 5px 0;
+            border-bottom: 1px solid #e0e7f0;
+        }
+        .plan-card ul li:before {
+            content: "•";
+            color: #f5b042;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        .feature-highlight {
+            background: linear-gradient(135deg, #f5b04210, #f5b04220);
+            padding: 25px;
+            border-radius: 16px;
+            margin: 30px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="logo-area">
+            <div class="logo">
+                <a href="../index.html" class="logo-link">
+                    <img src="../images/logo.png" alt="МастерСтрой" class="logo-img" onerror="this.src='https://placehold.co/50x50/f5b042/white?text=MS'">
+                    <div class="logo-text">
+                        <h1>МастерСтрой</h1>
+                        <p>строим с душой с 2010 года</p>
+                    </div>
+                </a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </div>
+        <div class="nav-links">
+            <a href="../index.html">Главная</a>
+            <a href="../services.html">Услуги</a>
+            <a href="../projects.html" class="active">Наши проекты</a>
+            <a href="../estimate.html">Калькулятор сметы</a>
+            <a href="../about.html">О компании</a>
+            <a href="../contacts.html">Контакты</a>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <a href="../projects.html" class="back-link">← Назад к проектам</a>
+    
+    <div class="service-detail">
+        <div class="service-detail-header">
+            <div class="service-detail-image">
+                <img src="../images/projects/classic.jpg" alt="Дом Классический" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Дом+Классический'">
+            </div>
+            <div class="service-detail-info">
+                <h1>Дом «Классический»</h1>
+                <div class="service-detail-price">от 7 200 000 ₽</div>
+                <ul class="service-features">
+                    <li>📍 Московская область, г. Истра</li>
+                    <li>🏠 Общая площадь: 180 м²</li>
+                    <li>📐 Участок: 10 соток</li>
+                    <li>⏱️ Срок строительства: 7 месяцев</li>
+                    <li>🏗️ Материал: кирпич</li>
+                </ul>
+                <button class="btn" onclick="showOrderForm()">Хочу такой же дом →</button>
+            </div>
+        </div>
+        
+        <div class="project-specs">
+            <div class="spec-item"><div class="label">Общая площадь</div><div class="value">180 м²</div></div>
+            <div class="spec-item"><div class="label">Жилая площадь</div><div class="value">135 м²</div></div>
+            <div class="spec-item"><div class="label">Количество комнат</div><div class="value">4</div></div>
+            <div class="spec-item"><div class="label">Санузлы</div><div class="value">2</div></div>
+            <div class="spec-item"><div class="label">Гараж</div><div class="value">на 2 авто</div></div>
+            <div class="spec-item"><div class="label">Терраса</div><div class="value">25 м²</div></div>
+        </div>
+        
+        <div class="service-description-full">
+            <h2>Описание проекта</h2>
+            <p>Элегантный кирпичный дом с эркером и большой террасой. Идеален для загородной жизни. Классическая архитектура с современными планировочными решениями. Дом выполнен в теплых тонах с использованием натуральных материалов, что создает уютную и комфортную атмосферу.</p>
+            
+            <div class="feature-highlight">
+                <h3>🏛️ Особенности</h3>
+                <p>• Эркерное остекление<br>
+                • Камин в гостиной<br>
+                • Большие панорамные окна<br>
+                • Ландшафтный дизайн в подарок<br>
+                • Классический архитектурный стиль</p>
+            </div>
+            
+            <h3>Планировка</h3>
+            <div class="plan-grid">
+                <div class="plan-card">
+                    <div class="icon">🏠</div>
+                    <h4>1 этаж</h4>
+                    <ul>
+                        <li>Гостиная (40 м²) с выходом на террасу</li>
+                        <li>Кухня-столовая (22 м²)</li>
+                        <li>Санузел</li>
+                        <li>Кабинет</li>
+                        <li>Котельная</li>
+                        <li>Терраса (25 м²)</li>
+                    </ul>
+                </div>
+                <div class="plan-card">
+                    <div class="icon">🛏️</div>
+                    <h4>2 этаж</h4>
+                    <ul>
+                        <li>Мастер-спальня (22 м²) с балконом</li>
+                        <li>3 спальни (15-18 м²)</li>
+                        <li>Общая ванная комната</li>
+                        <li>Гардеробная</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h3>Что входит в стоимость</h3>
+            <ul>
+                <li>Фундамент - ленточный</li>
+                <li>Стены - кирпич керамический</li>
+                <li>Кровля - металлочерепица</li>
+                <li>Окна - деревянные евроокна</li>
+                <li>Фасад - штукатурка + декор</li>
+                <li>Инженерные сети под ключ</li>
+                <li>Отделка - черновая</li>
+            </ul>
+        </div>
+        
+        <div class="service-cta">
+            <h3>Хотите построить такой же дом?</h3>
+            <button class="btn" onclick="showOrderForm()">Получить консультацию →</button>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>🏗️ МастерСтрой — строим будущее вместе</div>
+            <div>📱 +7 (495) 123-45-67</div>
+            <div>✉️ master@stroy.ru</div>
+        </div>
+        <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+    </div>
+</footer>
+
+<div class="chat-button" id="chatButton">
+    <div class="chat-button-icon">💬</div>
+    <div class="chat-button-text">Напишите нам</div>
+</div>
+
+<div class="chat-modal" id="chatModal">
+    <div class="chat-modal-content">
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <div class="chat-avatar">👨‍💼</div>
+                <div><h3>МастерСтрой Консалтинг</h3><p>Мы на связи</p></div>
+            </div>
+            <button class="chat-close" id="chatClose">&times;</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message received">
+                <div class="message-avatar">🤖</div>
+                <div class="message-bubble">Вам понравился классический проект? Расскажите о ваших пожеланиях!</div>
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <div class="quick-questions">
+                <button class="quick-btn" data-question="Хочу классический дом">🏛️ Хочу такой же дом</button>
+                <button class="quick-btn" data-question="Узнать стоимость">💰 Узнать стоимость</button>
+            </div>
+            <div class="chat-input-wrapper">
+                <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                <button id="chatSend" class="chat-send">📤</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="../js/calculator.js"></script>
+<script src="../js/chat.js"></script>
+<script src="../js/menu.js"></script>
+<script src="../js/form.js"></script>
+<script src="../js/main.js"></script>
+
+<script>
+    function showOrderForm() {
+        alert('✅ Заявка принята! Свяжемся с вами в ближайшее время.');
+    }
+</script>
+</body>
+</html>

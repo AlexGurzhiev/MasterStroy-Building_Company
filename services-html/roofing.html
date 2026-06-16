@@ -1,0 +1,301 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кровельные работы | МастерСтрой</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/service-pages.css">
+    <link rel="stylesheet" href="../css/chat.css">
+    <link rel="stylesheet" href="../css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .roof-types {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .roof-type-card {
+            background: #f8f9fc;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+            .roof-type-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .roof-type-card .icon {
+                font-size: 50px;
+                margin-bottom: 15px;
+            }
+
+            .roof-type-card h3 {
+                color: #f5b042;
+                margin-bottom: 10px;
+            }
+
+            .roof-type-card .price {
+                font-size: 22px;
+                font-weight: bold;
+                margin: 15px 0;
+                color: #0b2b3b;
+            }
+
+        .material-badge {
+            display: inline-block;
+            background: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 12px;
+        }
+
+        .guarantee-box {
+            background: linear-gradient(135deg, #f5b04210, #f5b04220);
+            padding: 25px;
+            border-radius: 20px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .roof-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .roof-step {
+            background: #f8f9fc;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+            .roof-step .icon {
+                font-size: 36px;
+                margin-bottom: 10px;
+            }
+
+            .roof-step h4 {
+                margin: 10px 0;
+            }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo-area">
+                <div class="logo">
+                    <a href="../index.html" class="logo-link">
+                        <img src="../images/logo.png" alt="МастерСтрой" class="logo-img" onerror="this.src='https://placehold.co/50x50/f5b042/white?text=MS'">
+                        <div class="logo-text">
+                            <h1>МастерСтрой</h1>
+                            <p>строим с душой с 2010 года</p>
+                        </div>
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+            <div class="nav-links">
+                <a href="../index.html">Главная</a>
+                <a href="../services.html" class="active">Услуги</a>
+                <a href="../projects.html">Наши проекты</a>
+                <a href="../estimate.html">Калькулятор сметы</a>
+                <a href="../about.html">О компании</a>
+                <a href="../contacts.html">Контакты</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <a href="../services.html" class="back-link">← Назад к услугам</a>
+
+        <div class="service-detail">
+            <div class="service-detail-header">
+                <div class="service-detail-image">
+                    <img src="../images/services/krovlya.jpg" alt="Инженерные сети" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Инженерные+сети'">
+                </div>
+                <div class="service-detail-info">
+                    <h1>Кровельные работы</h1>
+                    <div class="service-detail-price">от 2 500 ₽/м²</div>
+                    <ul class="service-features">
+                        <li>🏠 Любой тип кровли</li>
+                        <li>✅ Гарантия 10 лет</li>
+                        <li>🔧 Профессиональный монтаж</li>
+                        <li>📐 Бесплатный замер и проект</li>
+                        <li>🛡️ Утепление и гидроизоляция</li>
+                    </ul>
+                    <button class="btn" onclick="showOrderForm()">Рассчитать стоимость →</button>
+                </div>
+            </div>
+
+            <div class="service-description-full">
+                <h2>Типы кровли</h2>
+
+                <div class="roof-types">
+                    <div class="roof-type-card">
+                        <div class="icon">🏠</div>
+                        <h3>Металлочерепица</h3>
+                        <div class="price">от 2 500 ₽/м²</div>
+                        <p>Самый популярный и доступный вариант. Долговечность 30-50 лет.</p>
+                        <div>
+                            <span class="material-badge">Сталь 0.5мм</span>
+                            <span class="material-badge">Полиэстер</span>
+                            <span class="material-badge">Матовое покрытие</span>
+                        </div>
+                    </div>
+                    <div class="roof-type-card">
+                        <div class="icon">🛡️</div>
+                        <h3>Мягкая кровля</h3>
+                        <div class="price">от 3 200 ₽/м²</div>
+                        <p>Эстетичный вид, подходит для любых форм крыши. Срок службы 25-35 лет.</p>
+                        <div>
+                            <span class="material-badge">Битумная черепица</span>
+                            <span class="material-badge">Рулонная</span>
+                            <span class="material-badge">Мембранная</span>
+                        </div>
+                    </div>
+                    <div class="roof-type-card">
+                        <div class="icon">🏛️</div>
+                        <h3>Фальцевая кровля</h3>
+                        <div class="price">от 3 800 ₽/м²</div>
+                        <p>Премиум-класс. Полностью герметичная, идеальна для сложных крыш.</p>
+                        <div>
+                            <span class="material-badge">Медь</span>
+                            <span class="material-badge">Цинк-титан</span>
+                            <span class="material-badge">Алюцинк</span>
+                        </div>
+                    </div>
+                    <div class="roof-type-card">
+                        <div class="icon">🍂</div>
+                        <h3>Натуральная черепица</h3>
+                        <div class="price">от 5 000 ₽/м²</div>
+                        <p>Эксклюзивный вид, экологичность. Срок службы более 100 лет.</p>
+                        <div>
+                            <span class="material-badge">Керамическая</span>
+                            <span class="material-badge">Цементно-песчаная</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Этапы кровельных работ</h3>
+                <div class="roof-steps">
+                    <div class="roof-step">
+                        <div class="icon">📐</div>
+                        <h4>Проектирование</h4>
+                        <p>Расчёт нагрузок, подбор материалов, составление сметы</p>
+                    </div>
+                    <div class="roof-step">
+                        <div class="icon">🪚</div>
+                        <h4>Стропильная система</h4>
+                        <p>Монтаж стропил, обрешётки, контробрешётки</p>
+                    </div>
+                    <div class="roof-step">
+                        <div class="icon">🛡️</div>
+                        <h4>Гидро-пароизоляция</h4>
+                        <p>Защита от влаги и конденсата</p>
+                    </div>
+                    <div class="roof-step">
+                        <div class="icon">🔥</div>
+                        <h4>Утепление</h4>
+                        <p>Теплоизоляция кровли</p>
+                    </div>
+                    <div class="roof-step">
+                        <div class="icon">🏗️</div>
+                        <h4>Монтаж кровли</h4>
+                        <p>Укладка основного покрытия</p>
+                    </div>
+                    <div class="roof-step">
+                        <div class="icon">⚙️</div>
+                        <h4>Доборные элементы</h4>
+                        <p>Коньки, ендовы, снегозадержатели</p>
+                    </div>
+                </div>
+
+                <div class="guarantee-box">
+                    <div style="font-size: 48px; margin-bottom: 10px;">🔧</div>
+                    <h3>Наши гарантии</h3>
+                    <p>
+                        • Гарантия на кровельные работы - 10 лет<br>
+                        • Гарантия на материалы от производителя - до 50 лет<br>
+                        • Бесплатное обслуживание в первый год<br>
+                        • Выезд специалиста в течение 24 часов при проблемах
+                    </p>
+                </div>
+
+                <div class="service-cta">
+                    <h3>Нужна надёжная крыша?</h3>
+                    <p>Закажите бесплатный выезд специалиста для замера и расчёта</p>
+                    <button class="btn" onclick="showOrderForm()">Записаться на замер →</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>🏗️ МастерСтрой — строим будущее вместе</div>
+                <div>📱 +7 (495) 123-45-67</div>
+                <div>✉️ master@stroy.ru</div>
+            </div>
+            <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="chat-button" id="chatButton">
+        <div class="chat-button-icon">💬</div>
+        <div class="chat-button-text">Напишите нам</div>
+    </div>
+
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">👨‍💼</div>
+                    <div><h3>МастерСтрой Консалтинг</h3><p>Мы на связи</p></div>
+                </div>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-bubble">Здравствуйте! Какой тип кровли вас интересует?</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <div class="quick-questions">
+                    <button class="quick-btn" data-question="Металлочерепица">🏠 Металлочерепица</button>
+                    <button class="quick-btn" data-question="Мягкая кровля">🛡️ Мягкая кровля</button>
+                    <button class="quick-btn" data-question="Рассчитать стоимость">💰 Рассчитать стоимость</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                    <button id="chatSend" class="chat-send">📤</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/calculator.js"></script>
+    <script src="../js/chat.js"></script>
+    <script src="../js/menu.js"></script>
+    <script src="../js/form.js"></script>
+    <script src="../js/main.js"></script>
+
+    <script>
+        function showOrderForm() {
+            alert('✅ Заявка принята!\n\nСпециалист свяжется с вами для выбора удобного времени замера.\n\nТелефон: +7 (495) 123-45-67');
+        }
+    </script>
+</body>
+</html>

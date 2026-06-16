@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наши проекты | МастерСтрой</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/calculator.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <style>
+        .project-card-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            height: 100%;
+        }
+
+        .project-card-link:hover .project-card {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+        }
+
+        .project-image {
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+        }
+
+        .project-info {
+            padding: 24px;
+        }
+
+            .project-info h3 {
+                font-size: 1.3rem;
+                margin-bottom: 12px;
+                color: #0b2b3b;
+            }
+
+        .project-details {
+            display: flex;
+            gap: 12px;
+            margin: 12px 0;
+            flex-wrap: wrap;
+        }
+
+            .project-details span {
+                background: #f0f4fa;
+                padding: 4px 12px;
+                border-radius: 20px;
+                font-size: 0.85rem;
+            }
+
+        .project-price {
+            margin-top: 16px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #f5b042;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="images\logo.jpg" alt="МастерСтрой" class="logo-img">
+                    <div class="logo-text">
+                        <h1>МастерСтрой</h1>
+                        <p>строим с душой с 2010 года</p>
+                    </div>
+                    <div class="nav-links">
+                        <a href="index.html" class="nav-link">Главная</a>
+                        <a href="services.html" class="nav-link">Услуги</a>
+                        <a href="projects.html" class="nav-link active">Наши проекты</a>
+                        <a href="estimate.html" class="nav-link">Калькулятор сметы</a>
+                        <a href="about.html" class="nav-link">О компании</a>
+                        <a href="contacts.html" class="nav-link">Контакты</a>
+                    </div>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+    </header>
+
+    <main class="container">
+        <div class="section">
+            <h2 class="section-title">🏆 Наши реализованные проекты</h2>
+            <p style="margin-bottom: 20px; font-size: 1.1rem;">Более 350 домов и объектов сдано в эксплуатацию. Гордимся каждым проектом!</p>
+
+            <div class="projects-grid" id="projectsGrid">
+                <a href="projects-html\scandinavia.html" class="project-card-link">
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="images/projects/scandinavia.jpg" alt="Коттедж Скандинавия" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Скандинавия'">
+                        </div>
+                        <div class="project-info">
+                            <h3>Коттедж «Скандинавия»</h3>
+                            <div class="project-details">
+                                <span>220 м²</span>
+                                <span>2 этажа</span>
+                                <span>Газоблок</span>
+                            </div>
+                            <p>Современный скандинавский стиль с панорамными окнами.</p>
+                            <div class="project-price">от 8 900 000 ₽</div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="projects-html/classic.html" class="project-card-link">
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="images/projects/classic.jpg" alt="Дом Классический" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Классический'">
+                        </div>
+                        <div class="project-info">
+                            <h3>Дом «Классический»</h3>
+                            <div class="project-details">
+                                <span>180 м²</span>
+                                <span>2 этажа</span>
+                                <span>Кирпич</span>
+                            </div>
+                            <p>Элегантный кирпичный дом с эркером и террасой.</p>
+                            <div class="project-price">от 7 200 000 ₽</div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="projects-html/park.html" class="project-card-link">
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="images/projects/townhouse.jpg" alt="Таунхаус Парковый" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Парковый'">
+                        </div>
+                        <div class="project-info">
+                            <h3>Таунхаус «Парковый»</h3>
+                            <div class="project-details">
+                                <span>140 м²</span>
+                                <span>3 уровня</span>
+                                <span>Монолит</span>
+                            </div>
+                            <p>Современный комплекс из 6 таунхаусов с закрытой территорией.</p>
+                            <div class="project-price">от 5 900 000 ₽</div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="projects-html/eco.html" class="project-card-link">
+                    <div class="project-card">
+                        <div class="project-image-container">
+                            <img src="images/projects/eco.jpg" alt="Дом Эко-стиль" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Эко-стиль'">
+                        </div>
+                        <div class="project-info">
+                            <h3>Дом «Эко-стиль»</h3>
+                            <div class="project-details">
+                                <span>260 м²</span>
+                                <span>2 этажа</span>
+                                <span>Дерево</span>
+                            </div>
+                            <p>Экологичный дом с системой "Умный дом" и энергосбережением.</p>
+                            <div class="project-price">от 11 500 000 ₽</div>
+                        </div>
+                    </div>
+                </a>
+            </div></div>
+            <div style="margin-top: 48px; text-align: center; background: linear-gradient(135deg, #f5b04220, #f5b04210); padding: 32px; border-radius: 32px;">
+                <h3>Хотите такой же дом?</h3>
+                <p style="margin: 16px 0;">Оставьте заявку на бесплатную консультацию и индивидуальный расчёт</p>
+                <a href="contacts.html" class="btn">Заказать проект →</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>🏗️ МастерСтрой — строим будущее вместе</div>
+                <div>📱 +7 (495) 123-45-67</div>
+                <div>✉️ master@stroy.ru</div>
+            </div>
+            <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+        </div>
+    </footer>
+    <!-- Плавающая кнопка чата -->
+    <div class="chat-button" id="chatButton">
+        <div class="chat-button-icon">💬</div>
+        <div class="chat-button-text">Напишите нам</div>
+    </div>
+
+    <!-- Модальное окно чата -->
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">👨‍💼</div>
+                    <div>
+                        <h3>МастерСтрой Консалтинг</h3>
+                        <p>Мы на связи | Готовы помочь с выбором проекта</p>
+                    </div>
+                </div>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-bubble">
+                        Здравствуйте! 👋<br>
+                        Я консультант компании МастерСтрой.<br>
+                        Чем могу помочь? Расскажите о вашем проекте, и я помогу подобрать лучшее решение!
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="quick-questions">
+                    <button class="quick-btn" data-question="Хочу построить дом">🏠 Хочу построить дом</button>
+                    <button class="quick-btn" data-question="Нужен ремонт">🔨 Нужен ремонт</button>
+                    <button class="quick-btn" data-question="Рассчитать стоимость">💰 Рассчитать стоимость</button>
+                    <button class="quick-btn" data-question="Хочу заказать проект">📐 Хочу заказать проект</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                    <button id="chatSend" class="chat-send">📤</button>
+                </div>
+                <div class="chat-footer-text">
+                    * Мы отвечаем в рабочее время: Пн-Пт 9:00-20:00
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/calculator.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

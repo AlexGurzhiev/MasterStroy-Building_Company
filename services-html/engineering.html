@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инженерные сети | МастерСтрой</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/service-pages.css">
+    <link rel="stylesheet" href="../css/chat.css">
+    <link rel="stylesheet" href="../css/mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .engineering-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .eng-card {
+            background: #f8f9fc;
+            border-radius: 20px;
+            padding: 25px;
+            transition: transform 0.3s;
+        }
+
+            .eng-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .eng-card .icon {
+                font-size: 45px;
+                margin-bottom: 15px;
+            }
+
+            .eng-card h3 {
+                color: #f5b042;
+                margin-bottom: 15px;
+            }
+
+            .eng-card .price {
+                font-size: 20px;
+                font-weight: bold;
+                margin: 15px 0;
+                color: #0b2b3b;
+            }
+
+        .service-list {
+            list-style: none;
+            padding: 0;
+        }
+
+            .service-list li {
+                padding: 8px 0;
+                border-bottom: 1px solid #e0e7f0;
+            }
+
+                .service-list li:before {
+                    content: "✓";
+                    color: #f5b042;
+                    margin-right: 10px;
+                    font-weight: bold;
+                }
+
+        .eng-steps {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .eng-step {
+            background: #f5b04220;
+            padding: 15px;
+            border-radius: 12px;
+            flex: 1;
+            min-width: 150px;
+            text-align: center;
+        }
+
+            .eng-step .num {
+                font-size: 24px;
+                font-weight: bold;
+                color: #f5b042;
+            }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo-area">
+                <div class="logo">
+                    <a href="../index.html" class="logo-link">
+                        <img src="../images/logo.png" alt="МастерСтрой" class="logo-img" onerror="this.src='https://placehold.co/50x50/f5b042/white?text=MS'">
+                        <div class="logo-text">
+                            <h1>МастерСтрой</h1>
+                            <p>строим с душой с 2010 года</p>
+                        </div>
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+            <div class="nav-links">
+                <a href="../index.html">Главная</a>
+                <a href="../services.html" class="active">Услуги</a>
+                <a href="../projects.html">Наши проекты</a>
+                <a href="../estimate.html">Калькулятор сметы</a>
+                <a href="../about.html">О компании</a>
+                <a href="../contacts.html">Контакты</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <a href="../services.html" class="back-link">← Назад к услугам</a>
+
+        <div class="service-detail">
+            <div class="service-detail-header">
+                <div class="service-detail-image">
+                    <img src="../images/services/engineering.jpg" alt="Инженерные сети" onerror="this.src='https://placehold.co/600x400/f5b042/white?text=Инженерные+сети'">
+                </div>
+                <div class="service-detail-info">
+                    <h1>Инженерные сети</h1>
+                    <div class="service-detail-price">под ключ</div>
+                    <ul class="service-features">
+                        <li>⚡ Полный комплекс работ</li>
+                        <li>📋 Проектирование и монтаж</li>
+                        <li>✅ Сертифицированное оборудование</li>
+                        <li>🔧 Гарантия на работы 5 лет</li>
+                        <li>🏠 Под любые помещения</li>
+                    </ul>
+                    <button class="btn" onclick="showOrderForm()">Получить консультацию →</button>
+                </div>
+            </div>
+
+            <div class="service-description-full">
+                <h2>Виды работ</h2>
+
+                <div class="engineering-grid">
+                    <div class="eng-card">
+                        <div class="icon">⚡</div>
+                        <h3>Электроснабжение</h3>
+                        <div class="price">от 50 000 ₽</div>
+                        <ul class="service-list">
+                            <li>Проектирование электропроводки</li>
+                            <li>Монтаж щитков и автоматов</li>
+                            <li>Прокладка кабеля</li>
+                            <li>Установка розеток и выключателей</li>
+                            <li>Монтаж освещения</li>
+                            <li>Заземление и молниезащита</li>
+                        </ul>
+                    </div>
+                    <div class="eng-card">
+                        <div class="icon">🔥</div>
+                        <h3>Отопление</h3>
+                        <div class="price">от 120 000 ₽</div>
+                        <ul class="service-list">
+                            <li>Выбор и установка котла</li>
+                            <li>Монтаж радиаторов</li>
+                            <li>Система "тёплый пол"</li>
+                            <li>Разводка труб</li>
+                            <li>Автоматика и контроль</li>
+                            <li>Опрессовка и запуск</li>
+                        </ul>
+                    </div>
+                    <div class="eng-card">
+                        <div class="icon">💧</div>
+                        <h3>Водоснабжение</h3>
+                        <div class="price">от 80 000 ₽</div>
+                        <ul class="service-list">
+                            <li>Бурение скважины</li>
+                            <li>Монтаж насосной станции</li>
+                            <li>Разводка труб</li>
+                            <li>Установка фильтров</li>
+                            <li>Водонагреватели</li>
+                            <li>Канализация и септик</li>
+                        </ul>
+                    </div>
+                    <div class="eng-card">
+                        <div class="icon">🌬️</div>
+                        <h3>Вентиляция</h3>
+                        <div class="price">от 60 000 ₽</div>
+                        <ul class="service-list">
+                            <li>Расчёт воздухообмена</li>
+                            <li>Монтаж воздуховодов</li>
+                            <li>Установка вентиляторов</li>
+                            <li>Рекуперация тепла</li>
+                            <li>Кондиционирование</li>
+                            <li>Автоматизация</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Этапы работ</h3>
+                <div class="eng-steps">
+                    <div class="eng-step">
+                        <div class="num">1</div>
+                        <strong>Замеры</strong>
+                        <p>Выезд инженера</p>
+                    </div>
+                    <div class="eng-step">
+                        <div class="num">2</div>
+                        <strong>Проект</strong>
+                        <p>Проектирование и смета</p>
+                    </div>
+                    <div class="eng-step">
+                        <div class="num">3</div>
+                        <strong>Закупка</strong>
+                        <p>Материалов</p>
+                    </div>
+                    <div class="eng-step">
+                        <div class="num">4</div>
+                        <strong>Монтаж</strong>
+                        <p>Систем под ключ</p>
+                    </div>
+                    <div class="eng-step">
+                        <div class="num">5</div>
+                        <strong>Сдача</strong>
+                        <p>Пусконаладка</p>
+                    </div>
+                </div>
+
+                <div class="service-cta">
+                    <h3>Нужен проект инженерных сетей?</h3>
+                    <p>Закажите бесплатную консультацию инженера</p>
+                    <button class="btn" onclick="showOrderForm()">Вызвать инженера →</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>🏗️ МастерСтрой — строим будущее вместе</div>
+                <div>📱 +7 (495) 123-45-67</div>
+                <div>✉️ master@stroy.ru</div>
+            </div>
+            <div class="footer-copy">© 2025 Строительная компания "МастерСтрой". Все права защищены.</div>
+        </div>
+    </footer>
+
+    <div class="chat-button" id="chatButton">
+        <div class="chat-button-icon">💬</div>
+        <div class="chat-button-text">Напишите нам</div>
+    </div>
+
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">👨‍💼</div>
+                    <div><h3>МастерСтрой Консалтинг</h3><p>Мы на связи</p></div>
+                </div>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-bubble">Здравствуйте! Какие инженерные системы вас интересуют?</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <div class="quick-questions">
+                    <button class="quick-btn" data-question="Электроснабжение">⚡ Электроснабжение</button>
+                    <button class="quick-btn" data-question="Отопление">🔥 Отопление</button>
+                    <button class="quick-btn" data-question="Водоснабжение">💧 Водоснабжение</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Введите сообщение..." class="chat-input">
+                    <button id="chatSend" class="chat-send">📤</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/calculator.js"></script>
+    <script src="../js/chat.js"></script>
+    <script src="../js/menu.js"></script>
+    <script src="../js/form.js"></script>
+    <script src="../js/main.js"></script>
+
+    <script>
+        function showOrderForm() {
+            alert('✅ Заявка принята! Наш инженер свяжется с вами для уточнения деталей.');
+        }
+    </script>
+</body>
+</html>

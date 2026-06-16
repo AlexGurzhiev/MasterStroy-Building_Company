@@ -1,0 +1,113 @@
+/* ======================== БАЗОВЫЕ СТИЛИ ======================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+    background: #f5f7fc;
+    color: #1e2a3e;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Общие секции */
+.section {
+    padding: 48px 0;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 32px;
+    font-weight: 700;
+    border-left: 6px solid #f5b042;
+    padding-left: 20px;
+}
+
+/* Общие кнопки */
+.btn {
+    display: inline-block;
+    background: #f5b042;
+    color: #1e2a3e;
+    font-weight: bold;
+    padding: 12px 28px;
+    border-radius: 40px;
+    text-decoration: none;
+    transition: 0.2s;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.btn:hover {
+    background: #e09d2c;
+    transform: translateY(-2px);
+}
+
+/* Общие формы */
+.form-group {
+    margin-bottom: 24px;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+select, input, textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #ccd7e4;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+select:focus, input:focus, textarea:focus {
+    outline: none;
+    border-color: #f5b042;
+}
+
+.error-msg {
+    color: #c0392b;
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+.success-msg {
+    background: #dff0e6;
+    color: #2e7d32;
+    border-radius: 20px;
+    padding: 12px;
+}
+/* Стили для ссылок-карточек */
+.service-card-link,
+.project-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* Кнопка возврата */
+.back-link {
+    display: inline-block;
+    margin: 20px 0;
+    color: #f5b042;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+    .back-link:hover {
+        text-decoration: underline;
+        transform: translateX(-5px);
+    }
